@@ -1,5 +1,7 @@
 # Ignore environment files
 .env
+.env
+nextbyte/.env
 **/.env
 
 # Node modules
@@ -11,3 +13,5 @@ ios/build/
 
 # Logs
 *.log
+
+.vscode
